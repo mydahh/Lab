@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cloud Website Hosting</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background: #eaf2f8;
+            padding: 50px;
+        }
+
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            max-width: 600px;
+            margin: auto;
+            box-shadow: 0 0 10px #aaa;
+        }
+
+        h1 {
+            color: #1565c0;
+        }
+
+        button {
+            background: #1565c0;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Welcome to Cloud Computing</h1>
+
+    <h2>Website Hosting Project</h2>
+
+    <p>
+        This website is hosted using cloud technology.
+        Cloud hosting allows users to access websites
+        through the internet anytime and anywhere.
+    </p>
+
+    <button onclick="showMessage()">Click Here</button>
+
+    <p id="message"></p>
+</div>
+
+<script>
+    function showMessage() {
+        document.getElementById("message").innerHTML =
+        "Website is running successfully!";
+    }
+</script>
+
+</body>
+</html>
